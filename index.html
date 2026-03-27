@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Vacations - Find Your Perfect Getaway</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🌴 Dream Vacations</h1>
+            </div>
+            <nav>
+                <a href="#" class="cart-icon">🛒 Cart</a>
+                <a href="#" class="login-btn">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Carousel Banner -->
+    <section class="hero-carousel">
+        <div class="carousel-container">
+            <div class="carousel-slide active" data-slide="0">
+                <div class="carousel-content">
+                    <h2>Recommended: Tropical Paradise Escape</h2>
+                    <p>Experience the ultimate beach getaway</p>
+                </div>
+            </div>
+            <div class="carousel-slide" data-slide="1">
+                <div class="carousel-content">
+                    <h2>Mountain Adventure Awaits</h2>
+                    <p>Discover breathtaking peaks and valleys</p>
+                </div>
+            </div>
+            <div class="carousel-slide" data-slide="2">
+                <div class="carousel-content">
+                    <h2>City Explorer Package</h2>
+                    <p>Immerse yourself in vibrant cultures</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-btn prev-btn" onclick="moveCarousel(-1)">❮</button>
+        <button class="carousel-btn next-btn" onclick="moveCarousel(1)">❯</button>
+        <div class="carousel-dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <h2 class="section-title">Explore Our Vacation Packages</h2>
+
+        <div class="vacation-grid">
+            <!-- Family Vacations -->
+            <div class="vacation-card" data-category="family" data-package-id="family-beach-001">
+                <div class="vacation-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <span class="vacation-icon">👨‍👩‍👧‍👦</span>
+                </div>
+                <div class="vacation-details">
+                    <h3>Family Beach Resort</h3>
+                    <p>Perfect for families with kids-friendly activities and pools</p>
+                    <div class="vacation-meta">
+                        <span class="price">$2,499</span>
+                        <span class="duration">7 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vacation-card" data-category="family" data-package-id="family-theme-002">
+                <div class="vacation-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <span class="vacation-icon">🎢</span>
+                </div>
+                <div class="vacation-details">
+                    <h3>Theme Park Adventure</h3>
+                    <p>Exciting rides and entertainment for the whole family</p>
+                    <div class="vacation-meta">
+                        <span class="price">$3,299</span>
+                        <span class="duration">5 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vacation-card" data-category="family" data-package-id="family-nature-003">
+                <div class="vacation-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <span class="vacation-icon">🏞️</span>
+                </div>
+                <div class="vacation-details">
+                    <h3>National Park Explorer</h3>
+                    <p>Educational and fun outdoor experiences for families</p>
+                    <div class="vacation-meta">
+                        <span class="price">$1,899</span>
+                        <span class="duration">6 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Adult / Couples Vacations -->
+            <div class="vacation-card" data-category="adult" data-package-id="adult-romance-001">
+                <div class="vacation-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                    <span class="vacation-icon">💑</span>
+                </div>
+                <div class="vacation-details">
+                    <h3>Romantic Island Getaway</h3>
+                    <p>Adults-only resort with spa and fine dining</p>
+                    <div class="vacation-meta">
+                        <span class="price">$4,599</span>
+                        <span class="duration">7 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vacation-card" data-category="adult" data-package-id="adult-wine-002">
+                <div class="vacation-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                    <span class="vacation-icon">🍷</span>
+                </div>
+                <div class="vacation-details">
+                    <h3>Wine Country Tour</h3>
+                    <p>Vineyard visits, wine tastings, and gourmet experiences</p>
+                    <div class="vacation-meta">
+                        <span class="price">$3,799</span>
+                        <span class="duration">5 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vacation-card" data-category="adult" data-package-id="adult-luxury-003">
+                <div class="vacation-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                    <span class="vacation-icon">🏖️</span>
+                </div>
+                <div class="vacation-details">
+                    <h3>Luxury Beach Villa</h3>
+                    <p>Private villa with butler service and exclusive amenities</p>
+                    <div class="vacation-meta">
+                        <span class="price">$6,999</span>
+                        <span class="duration">7 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Adventure Vacations -->
+            <div class="vacation-card" data-category="adventure" data-package-id="adventure-hiking-001">
+                <div class="vacation-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);">
+                    <span class="vacation-icon">🥾</span>
+                </div>
+                <div class="vacation-details">
+                    <h3>Mountain Trekking Expedition</h3>
+                    <p>Challenging trails and stunning mountain vistas</p>
+                    <div class="vacation-meta">
+                        <span class="price">$2,899</span>
+                        <span class="duration">8 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vacation-card" data-category="adventure" data-package-id="adventure-safari-002">
+                <div class="vacation-image" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+                    <span class="vacation-icon">🦁</span>
+                </div>
+                <div class="vacation-details">
+                    <h3>African Safari Adventure</h3>
+                    <p>Wildlife viewing and luxury camping under the stars</p>
+                    <div class="vacation-meta">
+                        <span class="price">$5,499</span>
+                        <span class="duration">10 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vacation-card" data-category="adventure" data-package-id="adventure-diving-003">
+                <div class="vacation-image" style="background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);">
+                    <span class="vacation-icon">🤿</span>
+                </div>
+                <div class="vacation-details">
+                    <h3>Scuba Diving Paradise</h3>
+                    <p>Explore coral reefs and underwater marine life</p>
+                    <div class="vacation-meta">
+                        <span class="price">$3,499</span>
+                        <span class="duration">6 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cultural Vacations -->
+            <div class="vacation-card" data-category="cultural" data-package-id="cultural-europe-001">
+                <div class="vacation-image" style="background: linear-gradient(135deg, #fdcbf1 0%, #e6dee9 100%);">
+                    <span class="vacation-icon">🏛️</span>
+                </div>
+                <div class="vacation-details">
+                    <h3>European Heritage Tour</h3>
+                    <p>Historic sites, museums, and architectural wonders</p>
+                    <div class="vacation-meta">
+                        <span class="price">$4,299</span>
+                        <span class="duration">12 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vacation-card" data-category="cultural" data-package-id="cultural-asia-002">
+                <div class="vacation-image" style="background: linear-gradient(135deg, #ff6e7f 0%, #bfe9ff 100%);">
+                    <span class="vacation-icon">⛩️</span>
+                </div>
+                <div class="vacation-details">
+                    <h3>Asian Cultural Experience</h3>
+                    <p>Temples, traditions, and authentic local experiences</p>
+                    <div class="vacation-meta">
+                        <span class="price">$3,899</span>
+                        <span class="duration">10 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vacation-card" data-category="cultural" data-package-id="cultural-culinary-003">
+                <div class="vacation-image" style="background: linear-gradient(135deg, #c471f5 0%, #fa71cd 100%);">
+                    <span class="vacation-icon">🍜</span>
+                </div>
+                <div class="vacation-details">
+                    <h3>Culinary Discovery Tour</h3>
+                    <p>Cooking classes and food tours in exotic destinations</p>
+                    <div class="vacation-meta">
+                        <span class="price">$3,599</span>
+                        <span class="duration">8 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Relaxation Vacations -->
+            <div class="vacation-card" data-category="relaxation" data-package-id="relax-spa-001">
+                <div class="vacation-image" style="background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);">
+                    <span class="vacation-icon">🧘</span>
+                </div>
+                <div class="vacation-details">
+                    <h3>Wellness Spa Retreat</h3>
+                    <p>Rejuvenation with yoga, meditation, and spa treatments</p>
+                    <div class="vacation-meta">
+                        <span class="price">$3,299</span>
+                        <span class="duration">7 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vacation-card" data-category="relaxation" data-package-id="relax-tropical-002">
+                <div class="vacation-image" style="background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);">
+                    <span class="vacation-icon">🌺</span>
+                </div>
+                <div class="vacation-details">
+                    <h3>Tropical Resort Escape</h3>
+                    <p>All-inclusive beachfront relaxation and tranquility</p>
+                    <div class="vacation-meta">
+                        <span class="price">$2,799</span>
+                        <span class="duration">7 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vacation-card" data-category="relaxation" data-package-id="relax-countryside-003">
+                <div class="vacation-image" style="background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);">
+                    <span class="vacation-icon">🏡</span>
+                </div>
+                <div class="vacation-details">
+                    <h3>Countryside Cottage Retreat</h3>
+                    <p>Peaceful rural getaway with nature walks and local charm</p>
+                    <div class="vacation-meta">
+                        <span class="price">$1,599</span>
+                        <span class="duration">5 Days</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Dream Vacations. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="tripData.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

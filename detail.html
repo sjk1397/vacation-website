@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Details - Dream Vacations</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🌴 Dream Vacations</h1>
+            </div>
+            <nav>
+                <a href="index.html" class="back-btn">← Back to All Trips</a>
+                <a href="#" class="cart-icon">🛒 Cart</a>
+                <a href="#" class="login-btn">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Product Detail Section -->
+    <main class="container detail-container">
+        <div class="detail-header">
+            <h1 id="trip-title">Loading...</h1>
+            <p id="trip-description" class="trip-description"></p>
+        </div>
+
+        <div class="detail-content">
+            <!-- Trip Image -->
+            <div class="detail-image-section">
+                <div id="trip-image" class="detail-image">
+                    <span id="trip-icon" class="detail-icon"></span>
+                </div>
+                <div class="price-section">
+                    <span class="detail-price" id="trip-price">$0</span>
+                    <button class="book-now-btn">Book Now</button>
+                </div>
+            </div>
+
+            <!-- Trip Details -->
+            <div class="detail-info-section">
+                <h2>Trip Information</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="info-label">Destination</span>
+                        <span class="info-value" id="destination">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Type</span>
+                        <span class="info-value" id="travel-type">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Duration</span>
+                        <span class="info-value" id="duration">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Season</span>
+                        <span class="info-value" id="season">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Activities</span>
+                        <span class="info-value" id="activities">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Attractions</span>
+                        <span class="info-value" id="attractions">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Spend Tier</span>
+                        <span class="info-value" id="spend-tier">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Trip ID</span>
+                        <span class="info-value" id="trip-id">-</span>
+                    </div>
+                </div>
+
+                <div class="trip-highlights">
+                    <h3>Highlights</h3>
+                    <ul id="highlights-list">
+                        <!-- Dynamically populated -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Dream Vacations. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="tripData.js"></script>
+    <script src="detail.js"></script>
+</body>
+</html>
